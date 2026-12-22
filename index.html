@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><meta name="color-scheme" content="light dark"><title>FlowControl — проверка соединения</title>
+<style>
+:root{color-scheme:light dark;font:16px/1.5 system-ui,sans-serif;background:#f2f3ed;color:#262d25}
+@media(prefers-color-scheme:dark){:root{background:#1b201a;color:#ecf0e9}}
+body{margin:0;padding:max(1.2rem,env(safe-area-inset-top)) 1.2rem max(1.5rem,env(safe-area-inset-bottom))}
+main{max-width:34rem;margin:0 auto}h1{font-size:1.55rem;line-height:1.2}p{opacity:.82}
+ol{list-style:none;padding:0;display:grid;gap:.65rem}
+li{border:1px solid #85917c77;border-radius:12px;padding:.7rem .8rem;display:flex;flex-direction:column;gap:.2rem}
+.status{font-size:.9rem;overflow-wrap:anywhere;opacity:.85}
+.ok{color:#237a3b;font-weight:650}.bad{color:#ac322b;font-weight:650}
+@media(prefers-color-scheme:dark){.ok{color:#a6e2b2}.bad{color:#ffb5af}}
+button{font:inherit;padding:.65rem 1rem;border-radius:10px;border:1px solid #7e8d75;background:transparent;color:inherit;min-height:44px}
+</style></head>
+<body><main><h1>Проверка FlowControl без VPN</h1><p>Это независимый тест GitHub Pages. Он не входит в аккаунт и не читает задачи, пароли или личные данные.</p>
+<ol aria-live="polite">
+<li>1. HTML <span class="status ok">Открыто</span></li>
+<li>2. Встроенный JavaScript <span id="inline" class="status">Ожидает запуска</span></li>
+<li>3. Внешние JS-модули (~200 КБ) <span id="module" class="status">Ожидает загрузки</span></li>
+<li>4. Настройки с GitHub Pages <span id="config" class="status">Ожидает загрузки</span></li>
+<li>5. Supabase из браузера (с API-ключом) <span id="health" class="status">Ожидает проверки</span></li>
+</ol>
+<p id="summary">Подожди до 30 секунд. Если какой-то пункт не изменится, это тоже результат.</p>
+<button onclick="location.reload()">Повторить проверку</button>
+<p><small>Проверка не отправляет отчёт автоматически и не хранит данные.</small></p>
+</main><script>window.probeStarted=performance.now();var el=document.getElementById('inline');el.className='status ok';el.textContent='Работает';</script><script type="module" src="./check.js"></script></body></html>
