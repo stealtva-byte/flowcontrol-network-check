@@ -1,0 +1,1 @@
+import{E as e,S as t,w as n}from"./index-C02BT2l0.js";var r=e(n(),1),i=t();function a(e){let t=(0,r.lazy)(async()=>{let t=await e();return typeof t==`object`&&`default`in t?t:{default:t}});return function(e){return(0,i.jsx)(r.Suspense,{fallback:null,children:(0,i.jsx)(t,{...e})})}}export{a as t};

@@ -1,0 +1,1 @@
+import{x as e}from"./index-C02BT2l0.js";function t(e,t){return(...e)=>{try{return t(...e)}catch{throw Error(void 0)}}}var n=t(0,e);export{n as t};

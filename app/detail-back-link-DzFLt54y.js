@@ -1,0 +1,1 @@
+import{t as e}from"./ArrowLeft.es-9mDw2JBp.js";import{S as t,i as n}from"./index-C02BT2l0.js";var r=t();function i({children:t,href:i,onClick:a}){return(0,r.jsxs)(n,{className:`detail-back-link`,href:i,onClick:a,children:[(0,r.jsx)(e,{size:18,"aria-hidden":`true`}),(0,r.jsx)(`span`,{children:t})]})}export{i as t};
